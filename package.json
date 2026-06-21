@@ -15,9 +15,9 @@
   "author": "",
   "license": "MIT",
   "dependencies": {
-    "@actions/core": "1.9.1",
+    "@actions/core": "1.11.1",
     "@octokit/action": "^4.0.8",
-    "js-yaml": "^4.1.0",
+    "js-yaml": "^4.2.0",
     "mime-types": "^2.1.35",
     "parse-diff": "^0.9.0",
     "twitter-api-v2": "^1.12.7",
@@ -27,8 +27,8 @@
     "@vercel/ncc": "^0.34.0",
     "nock": "^13.2.9",
     "prettier": "^2.7.1",
-    "semantic-release": "^19.0.5",
-    "tap": "^16.3.0"
+    "semantic-release": "^25.0.5",
+    "tap": "^21.7.4"
   },
   "repository": "github:twitter-together/action",
   "release": {
